@@ -70,7 +70,7 @@ export default function FeedPage() {
 
   const fetchPosts = async () => {
   try {
-    const res = await fetch("https://eyadmoneim-jarvis-hub.hf.space");
+    const res = await fetch("https://eyadmoneim-jarvis-hub.hf.space/posts");
     if (res.ok) setPosts(await res.json());
   } catch (err) { console.error(err); }
 };
